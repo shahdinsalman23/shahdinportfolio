@@ -21,6 +21,8 @@ const Certification = () => {
               AI for React Developers
             </h4>
           </a>
+
+          <span className='text-sm mb-2'>2025</span>
         </li>
 
         <li className='timeline-item'>
@@ -34,6 +36,8 @@ const Certification = () => {
               Meta React Specialization
             </h4>
           </a>
+
+          <span className='text-sm mb-2'>2025</span>
         </li>
 
         <li className='timeline-item'>
@@ -47,6 +51,8 @@ const Certification = () => {
               Building Production-Ready React Apps: Setup to Deployment with Firebase
             </h4>
           </a>
+
+          <span className='text-sm mb-2'>2025</span>
         </li>
 
         <li className='timeline-item'>
@@ -60,6 +66,8 @@ const Certification = () => {
               Programming with JavaScript
             </h4>
           </a>
+
+          <span className='text-sm mb-2'>2025</span>
         </li>
 
         <li className='timeline-item'>
@@ -73,6 +81,8 @@ const Certification = () => {
               HTML and CSS in depth
             </h4>
           </a>
+
+          <span className='text-sm mb-2'>2025</span>
         </li>
 
         <li className='timeline-item'>
