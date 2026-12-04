@@ -6,6 +6,8 @@ import { projects } from '@/public/data/projects'
 import Project from '@/components/Project'
 import { FilterItem } from '@/components'
 
+const categories = ['All', 'eCommerce', 'Web Development', 'UI/UX']
+
 const PortfolioPage = () => {
   const [selected, setSelected] = useState('All')
   const [filtered, setFiltered] = useState(projects)
@@ -44,7 +46,7 @@ const PortfolioPage = () => {
 
       <section className='projects'>
         <ul className='filter-list'>
-          {['All', 'Design', 'Development'].map((category) => (
+          {categories.map((category) => (
             <FilterItem
               key={category}
               category={category}
@@ -69,21 +71,11 @@ const PortfolioPage = () => {
             </div>
           </button>
           <ul className='select-list'>
-            <li className='select-item'>
-              <button onClick={handleSelectItem}>All</button>
-            </li>
-
-            <li className='select-item'>
-              <button onClick={handleSelectItem}>Design</button>
-            </li>
-
-            <li className='select-item'>
-              <button onClick={handleSelectItem}>Applications</button>
-            </li>
-
-            <li className='select-item'>
-              <button onClick={handleSelectItem}>Development</button>
-            </li>
+            {categories.map((category) => (
+              <li className='select-item' key={category}>
+                <button onClick={handleSelectItem}>{category}</button>
+              </li>
+            ))}
           </ul>
         </div>
 

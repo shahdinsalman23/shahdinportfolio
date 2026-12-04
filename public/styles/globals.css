@@ -1396,7 +1396,7 @@ textarea.form-input::-webkit-resizer {
       width: 120px !important;
       height: 120px !important;
       object-fit: cover !important;
-      object-position: 0px -10px !important;
+      object-position: 0px 0px !important;
       border-radius: 20px !important;
     }
   }
@@ -1878,7 +1878,7 @@ textarea.form-input::-webkit-resizer {
       width: 120px;
       height: 120px;
       object-fit: cover;
-      object-position: 0px -10px;
+      object-position: 0px 0px;
       border-radius: 20px;
   }
   }
@@ -2076,7 +2076,7 @@ textarea.form-input::-webkit-resizer {
     height: 150px;
     object-fit: cover;
     border-radius: 20px;
-    object-position: 0px -10px;
+    object-position: 0px 0px;
   }
 
   .info-content .name {

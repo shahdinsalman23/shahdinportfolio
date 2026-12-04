@@ -35,6 +35,10 @@ export const stacks = [
     title: 'TypeScript',
     url: '/images/stack/ts.svg',
   },
+  {
+    title: 'Supabase',
+    url: '/images/stack/supabase.svg',
+  },
   // {
   //   title: 'Rails',
   //   url: '/images/stack/rails.svg',

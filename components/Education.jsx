@@ -12,6 +12,14 @@ const Education = () => {
       <ol className='timeline-list'>
         <li className='timeline-item'>
           <h4 className='h4 timeline-item-title'>
+            Bachelor of Science in Computer Science (BSCS) | Virtual University of Pakistan
+          </h4>
+
+          <span className='text-sm mb-2'>2026 — Present</span>
+        </li>
+
+        <li className='timeline-item'>
+          <h4 className='h4 timeline-item-title'>
             Intermediate | Govt Boys Degree College 
           </h4>
 

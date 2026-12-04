@@ -12,19 +12,40 @@ const Experiences = () => {
       <ol className='timeline-list'>
         <li className='timeline-item'>
           <h4 className='h4 timeline-item-title'>
+            Frontend Developer | Sigma Empire
+          </h4>
+
+          <span className='text-sm mb-2'>Oct 2025 — Present</span>
+
+          <p className='timeline-text'>
+            Built full Next.js eCommerce storefront and admin dashboard with GSAP animations.
+          </p>
+          <p className='timeline-text'>
+            Developed storefront flows including product pages, cart, coupons, auth, and order tracking.
+          </p>
+          <p className='timeline-text'>
+            Created admin modules for analytics, catalog, variation inventory, and media library.
+          </p>
+          <p className='timeline-text'>
+            Integrated Stripe payments, Shippo live shipping, and ISR for instant updates.
+          </p>
+        </li>
+
+        <li className='timeline-item'>
+          <h4 className='h4 timeline-item-title'>
             Frontend Developer | Brandrevam
           </h4>
 
-          <span className='text-sm mb-2'>May 2024 — Present</span>
+          <span className='text-sm mb-2'>May 2024 — Sep 2025</span>
 
           <p className='timeline-text'>
-            Developed 5+ dynamic web applications using React.js and Next.js, focusing on scalability and optimal performance for 5,000+ monthly users.
+            Built and maintained React.js and Next.js apps for live startup client projects.
           </p>
           <p className='timeline-text'>
-            Integrated RESTful APIs to enable real-time data fetching and dynamic user interactions.
+            Integrated RESTful APIs for dynamic data rendering across client apps.
           </p>
           <p className='timeline-text'>
-            Collaborated with UX/UI teams to translate Figma designs into responsive, pixel-perfect React components, reducing design-to-development time by 20%.
+            Turned Figma designs into responsive React components with direct client collaboration.
           </p>
         </li>
 
@@ -34,14 +55,33 @@ const Experiences = () => {
           </h4>
 
           <span className='text-sm mb-2'>Nov 2022 — Apr 2024</span>
+
           <p className='timeline-text'>
-            Developed and maintained 15+ responsive web applications using HTML5, CSS3, and Bootstrap 5, improving user engagement by 40% through intuitive UI/UX design.
+            Built responsive, cross-browser UI components using HTML5, CSS3, and Bootstrap.
           </p>
           <p className='timeline-text'>
-            Leveraged jQuery and JavaScript to enhance interactivity, reducing page load time by 25% through DOM optimization.
+            Collaborated on JavaScript features while owning full HTML/CSS page builds.
           </p>
           <p className='timeline-text'>
-            Conducted cross-browser testing and resolved 95% of UI inconsistencies using Chrome DevTools and CSS Grid/Flexbox.
+            Self-learned React.js and Next.js on practice projects to transition into full frontend roles.
+          </p>
+        </li>
+
+        <li className='timeline-item'>
+          <h4 className='h4 timeline-item-title'>
+            Packing Department Supervisor | Osaka Lighting
+          </h4>
+
+          <span className='text-sm mb-2'>Aug 2020 — Jun 2022</span>
+
+          <p className='timeline-text'>
+            Promoted to Packaging Supervisor in 4 months, managing half of daily operations.
+          </p>
+          <p className='timeline-text'>
+            Enforced quality checks to prevent defective or damaged dispatches.
+          </p>
+          <p className='timeline-text'>
+            Led line staff for steady output, discipline, and daily reporting.
           </p>
         </li>
 
