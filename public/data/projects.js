@@ -36,6 +36,12 @@ export const projects = [
     category: 'Web Development',
   },
   {
+    title: 'DTS Distribution',
+    link: 'https://shahdinsalman23.github.io/dts-distribution/index.html',
+    media: '/images/projects/dtsdistribution.jpg',
+    category: 'Web Development',
+  },
+  {
     title: 'Onliverse',
     link: 'https://onliversetech.netlify.app/',
     media: '/images/projects/onliverse.png',
