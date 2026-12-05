@@ -1,42 +1,29 @@
 'use client'
-import { useRef, useState } from 'react'
+import { useMemo, useState } from 'react'
 
 // assets
 import { projects } from '@/public/data/projects'
-import Project from '@/components/Project'
-import { FilterItem } from '@/components'
 
 const categories = ['All', 'eCommerce', 'Web Development', 'UI/UX']
 
 const PortfolioPage = () => {
   const [selected, setSelected] = useState('All')
-  const [filtered, setFiltered] = useState(projects)
-  const filterSelectRef = useRef(null)
 
-  const filterItems = (category) => {
-    setSelected(category)
-    if (category === 'All') {
-      setFiltered(projects)
-    } else {
-      const newProjects = projects.filter(
-        (project) => project.category === category
-      )
-      setFiltered(newProjects)
-    }
-  }
-
-  const handleSelectItem = (e) => {
-    const newSelected = e.currentTarget.textContent
-    setSelected((prevSelected) => {
-      // Call filterItems with the new selected value
-      filterItems(newSelected)
-      return newSelected // Return the new selected value
+  const counts = useMemo(() => {
+    const result = { All: projects.length }
+    projects.forEach((p) => {
+      result[p.category] = (result[p.category] || 0) + 1
     })
-    // Toggle the active class based on the new selection
-    if (filterSelectRef.current) {
-      filterSelectRef.current.classList.toggle('active')
-    }
-  }
+    return result
+  }, [])
+
+  const filtered = useMemo(
+    () =>
+      selected === 'All'
+        ? projects
+        : projects.filter((project) => project.category === selected),
+    [selected]
+  )
 
   return (
     <article className='portfolio active'>
@@ -45,43 +32,64 @@ const PortfolioPage = () => {
       </header>
 
       <section className='projects'>
-        <ul className='filter-list'>
+        <p className='pf-intro'>
+          Live products I have built for clients and startups. Open any project
+          to see it running.
+        </p>
+
+        <div className='pf-filters' role='group' aria-label='Filter projects'>
           {categories.map((category) => (
-            <FilterItem
+            <button
               key={category}
-              category={category}
-              selected={selected}
-              filterItems={filterItems}
-            />
+              type='button'
+              className='pf-filter'
+              aria-pressed={selected === category}
+              onClick={() => setSelected(category)}
+            >
+              {category}
+              <span className='pf-count'>{counts[category] || 0}</span>
+            </button>
           ))}
-        </ul>
-
-        <div className='filter-select-box'>
-          <button
-            className='filter-select'
-            ref={filterSelectRef}
-            onClick={(e) => {
-              e.target.classList.toggle('active')
-            }}
-          >
-            <div className='select-value'>{selected}</div>
-
-            <div className='select-icon'>
-              <ion-icon name='chevron-down'></ion-icon>
-            </div>
-          </button>
-          <ul className='select-list'>
-            {categories.map((category) => (
-              <li className='select-item' key={category}>
-                <button onClick={handleSelectItem}>{category}</button>
-              </li>
-            ))}
-          </ul>
         </div>
 
-        <ul className='project-list'>
-          {filtered.map((project) => (
-            <Project project={project} key={project.title} />
+        {/* key forces the cards to replay their entrance when the filter changes */}
+        <ul className='pf-grid' key={selected}>
+          {filtered.map((project, i) => (
+            <li
+              className='pf-card'
+              key={project.title}
+              style={{ animationDelay: `${i * 45}ms` }}
+            >
+              <a
+                href={project.link}
+                target='_blank'
+                rel='noopener noreferrer'
+                aria-label={`Open ${project.title} live website`}
+              >
+                <div className='pf-media'>
+                  <img
+                    src={project.media}
+                    alt={`${project.title} website preview`}
+                    loading='lazy'
+                  />
+                  <span className='pf-visit'>
+                    <ion-icon name='eye-outline'></ion-icon>
+                    Live preview
+                  </span>
+                </div>
+
+                <div className='pf-body'>
+                  <h3 className='pf-title'>{project.title}</h3>
+                  <p className='pf-category'>{project.category}</p>
+                  <p className='pf-desc'>{project.description}</p>
+                  <ul className='pf-tags'>
+                    {project.tech.map((t) => (
+                      <li key={t}>{t}</li>
+                    ))}
+                  </ul>
+                </div>
+              </a>
+            </li>
           ))}
         </ul>
       </section>

@@ -11,10 +11,10 @@ export const stacks = [
     title: 'Bootstrap',
     url: '/images/stack/bootstrap.svg',
   },
-  {
-    title: 'jQuery',
-    url: '/images/stack/jquery.svg',
-  },
+  // {
+  //   title: 'jQuery',
+  //   url: '/images/stack/jquery.svg',
+  // },
   {
     title: 'JavaScript',
     url: '/images/stack/js.svg',

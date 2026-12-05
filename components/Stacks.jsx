@@ -14,7 +14,7 @@ const Stacks = () => {
       </ul>
     </section>
     <section className='stack'>
-        <h3 className='h3 stack-title'>File to code</h3>
+        <h3 className='h3 stack-title'>Design Tools</h3>
         <ul className='grid grid-cols-2 gap-5 my-10 lg:grid-cols-6 md:grid-cols-3'>
           {designtech.map((tool, i) => (
             <Stack key={i} stack={tool} />

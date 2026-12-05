@@ -33,7 +33,7 @@ const Education = () => {
 
         <li className='timeline-item'>
           <h4 className='h4 timeline-item-title'>
-            Matriculation | Ghazali Public Grammer School
+            Matriculation | Ghazali Public Grammar School
           </h4>
 
           <span className='text-sm mb-2'>2018 - 2020</span>
